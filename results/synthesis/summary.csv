@@ -1,0 +1,3 @@
+configuration,cell_area_um2,clock_period_ns,setup_slack_ns,hold_slack_ns
+baseline,16068.262,20,0.9309,0.0080
+forwarding,16572.864,20,1.3179,0.0080

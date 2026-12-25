@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+*.vcd
+
+results/benchmarks.log
+results/synthesis/*.v
+results/synthesis/*.log
+results/timing/*-50mhz.log
+
+technology/*.lib

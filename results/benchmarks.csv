@@ -1,0 +1,11 @@
+benchmark,configuration,cycles,retired,stalls,redirects
+independent,forwarding,69,64,0,0
+independent,baseline,69,64,0,0
+alu_chain,forwarding,70,65,0,0
+alu_chain,baseline,198,65,128,0
+load_use,forwarding,103,66,32,0
+load_use,baseline,137,66,66,0
+branch_loop,forwarding,87,52,0,15
+branch_loop,baseline,121,52,34,15
+forward_priority,forwarding,15,7,1,1
+forward_priority,baseline,22,7,8,1
