@@ -67,7 +67,9 @@ The library is not included in this repository.
 
 ## Limitations
 
-This is an implementation of the RV32I integer instruction subset. It does not implement caches, privileged execution, virtual memory, or a complete exception-handling architecture.
+The core implements a subset of RV32I integer instructions
+with separate instruction and data memories. Caches, virtual memory,
+privileged execution and full exception handling are outside the project scope.
 
 The core assumes fixed-latency memory access. The memory fault signal
 is asserted only for invalid memory transactions. General-purpose
